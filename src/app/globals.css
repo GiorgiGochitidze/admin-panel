@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+*{
+  font-family: "Roboto";
+}
+
+@theme {
+  --breakpoint-xss: 350px;
+}
+
+body{
+  overflow-x: hidden;
+}
+
+@font-face {
+  font-family: 'Roboto';
+  src: url('/fonts/Roboto-VariableFont_wdth,wght.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
